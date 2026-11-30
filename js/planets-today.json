@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-29",
-  "updated_ist": "2026-11-29T19:11:39+05:30",
+  "date": "2026-11-30",
+  "updated_ist": "2026-11-30T21:30:58+05:30",
   "planets": {
     "sun": {
       "sign": "Sagittarius",
-      "degree": "7\u00b020'",
-      "longitude": 247.35,
+      "degree": "8\u00b027'",
+      "longitude": 248.46,
       "energy": "expansion, truth, freedom"
     },
     "moon": {
-      "sign": "Leo",
-      "degree": "15\u00b045'",
-      "longitude": 135.75,
-      "energy": "creativity, confidence, self-expression"
+      "sign": "Virgo",
+      "degree": "1\u00b001'",
+      "longitude": 151.03,
+      "energy": "analysis, devotion, refinement"
     },
     "venus": {
       "sign": "Libra",
-      "degree": "27\u00b013'",
-      "longitude": 207.23,
+      "degree": "27\u00b048'",
+      "longitude": 207.82,
       "energy": "balance, partnership, harmony"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b043'",
-      "longitude": 146.73,
+      "degree": "26\u00b046'",
+      "longitude": 146.77,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b002'",
-      "longitude": 8.04,
+      "degree": "8\u00b001'",
+      "longitude": 8.02,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Sagittarius (7\u00b020') \u2014 identity and life force through expansion, truth, freedom\nMoon in Leo (15\u00b045') \u2014 emotions and instincts through creativity, confidence, self-expression\nVenus in Libra (27\u00b013') \u2014 love, beauty and values through balance, partnership, harmony\nJupiter in Leo (26\u00b043') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b002') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Sagittarius (8\u00b027') \u2014 identity and life force through expansion, truth, freedom\nMoon in Virgo (1\u00b001') \u2014 emotions and instincts through analysis, devotion, refinement\nVenus in Libra (27\u00b048') \u2014 love, beauty and values through balance, partnership, harmony\nJupiter in Leo (26\u00b046') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b001') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
