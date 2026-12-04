@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-03",
-  "updated_ist": "2026-12-03T09:40:26+05:30",
+  "date": "2026-12-04",
+  "updated_ist": "2026-12-04T10:59:43+05:30",
   "planets": {
     "sun": {
       "sign": "Sagittarius",
-      "degree": "10\u00b059'",
-      "longitude": 251.0,
+      "degree": "12\u00b004'",
+      "longitude": 252.07,
       "energy": "expansion, truth, freedom"
     },
     "moon": {
       "sign": "Libra",
-      "degree": "4\u00b022'",
-      "longitude": 184.38,
+      "degree": "17\u00b053'",
+      "longitude": 197.89,
       "energy": "balance, partnership, harmony"
     },
     "venus": {
       "sign": "Libra",
-      "degree": "29\u00b016'",
-      "longitude": 209.27,
+      "degree": "29\u00b055'",
+      "longitude": 209.93,
       "energy": "balance, partnership, harmony"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b051'",
-      "longitude": 146.86,
+      "degree": "26\u00b053'",
+      "longitude": 146.89,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
       "degree": "7\u00b058'",
-      "longitude": 7.98,
+      "longitude": 7.97,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Sagittarius (10\u00b059') \u2014 identity and life force through expansion, truth, freedom\nMoon in Libra (4\u00b022') \u2014 emotions and instincts through balance, partnership, harmony\nVenus in Libra (29\u00b016') \u2014 love, beauty and values through balance, partnership, harmony\nJupiter in Leo (26\u00b051') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b058') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Sagittarius (12\u00b004') \u2014 identity and life force through expansion, truth, freedom\nMoon in Libra (17\u00b053') \u2014 emotions and instincts through balance, partnership, harmony\nVenus in Libra (29\u00b055') \u2014 love, beauty and values through balance, partnership, harmony\nJupiter in Leo (26\u00b053') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b058') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
