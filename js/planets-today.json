@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-04",
-  "updated_ist": "2026-12-04T10:59:43+05:30",
+  "date": "2026-12-05",
+  "updated_ist": "2026-12-05T19:09:00+05:30",
   "planets": {
     "sun": {
       "sign": "Sagittarius",
-      "degree": "12\u00b004'",
-      "longitude": 252.07,
+      "degree": "13\u00b025'",
+      "longitude": 253.43,
       "energy": "expansion, truth, freedom"
     },
     "moon": {
-      "sign": "Libra",
-      "degree": "17\u00b053'",
-      "longitude": 197.89,
-      "energy": "balance, partnership, harmony"
+      "sign": "Scorpio",
+      "degree": "4\u00b042'",
+      "longitude": 214.71,
+      "energy": "transformation, depth, intensity"
     },
     "venus": {
-      "sign": "Libra",
-      "degree": "29\u00b055'",
-      "longitude": 209.93,
-      "energy": "balance, partnership, harmony"
+      "sign": "Scorpio",
+      "degree": "0\u00b047'",
+      "longitude": 210.8,
+      "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b053'",
-      "longitude": 146.89,
+      "degree": "26\u00b055'",
+      "longitude": 146.93,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "7\u00b058'",
-      "longitude": 7.97,
+      "degree": "7\u00b057'",
+      "longitude": 7.95,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Sagittarius (12\u00b004') \u2014 identity and life force through expansion, truth, freedom\nMoon in Libra (17\u00b053') \u2014 emotions and instincts through balance, partnership, harmony\nVenus in Libra (29\u00b055') \u2014 love, beauty and values through balance, partnership, harmony\nJupiter in Leo (26\u00b053') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b058') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Sagittarius (13\u00b025') \u2014 identity and life force through expansion, truth, freedom\nMoon in Scorpio (4\u00b042') \u2014 emotions and instincts through transformation, depth, intensity\nVenus in Scorpio (0\u00b047') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b055') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b057') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
