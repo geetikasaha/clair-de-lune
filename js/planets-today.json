@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-12",
-  "updated_ist": "2026-12-12T02:46:35+05:30",
+  "date": "2026-12-13",
+  "updated_ist": "2026-12-13T01:29:02+05:30",
   "planets": {
     "sun": {
       "sign": "Sagittarius",
-      "degree": "19\u00b050'",
-      "longitude": 259.85,
+      "degree": "20\u00b048'",
+      "longitude": 260.81,
       "energy": "expansion, truth, freedom"
     },
     "moon": {
-      "sign": "Capricorn",
-      "degree": "20\u00b045'",
-      "longitude": 290.75,
-      "energy": "ambition, discipline, long-term structure"
+      "sign": "Aquarius",
+      "degree": "1\u00b054'",
+      "longitude": 301.91,
+      "energy": "innovation, community, higher ideals"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "5\u00b021'",
-      "longitude": 215.36,
+      "degree": "6\u00b005'",
+      "longitude": 216.1,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
@@ -33,5 +33,5 @@
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Sagittarius (19\u00b050') \u2014 identity and life force through expansion, truth, freedom\nMoon in Capricorn (20\u00b045') \u2014 emotions and instincts through ambition, discipline, long-term structure\nVenus in Scorpio (5\u00b021') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (27\u00b001') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b055') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Sagittarius (20\u00b048') \u2014 identity and life force through expansion, truth, freedom\nMoon in Aquarius (1\u00b054') \u2014 emotions and instincts through innovation, community, higher ideals\nVenus in Scorpio (6\u00b005') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (27\u00b001') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b055') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
