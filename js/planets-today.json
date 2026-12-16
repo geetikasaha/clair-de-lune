@@ -1,37 +1,37 @@
 {
   "date": "2026-12-16",
-  "updated_ist": "2026-12-16T06:09:13+05:30",
+  "updated_ist": "2026-12-16T21:04:18+05:30",
   "planets": {
     "sun": {
       "sign": "Sagittarius",
-      "degree": "24\u00b003'",
-      "longitude": 264.06,
+      "degree": "24\u00b041'",
+      "longitude": 264.69,
       "energy": "expansion, truth, freedom"
     },
     "moon": {
       "sign": "Pisces",
-      "degree": "10\u00b010'",
-      "longitude": 340.18,
+      "degree": "17\u00b052'",
+      "longitude": 347.87,
       "energy": "intuition, dissolution, boundless compassion"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "8\u00b041'",
-      "longitude": 218.7,
+      "degree": "9\u00b013'",
+      "longitude": 219.22,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "27\u00b000'",
+      "degree": "26\u00b059'",
       "longitude": 147.0,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
       "degree": "7\u00b057'",
-      "longitude": 7.95,
+      "longitude": 7.96,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Sagittarius (24\u00b003') \u2014 identity and life force through expansion, truth, freedom\nMoon in Pisces (10\u00b010') \u2014 emotions and instincts through intuition, dissolution, boundless compassion\nVenus in Scorpio (8\u00b041') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (27\u00b000') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b057') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Sagittarius (24\u00b041') \u2014 identity and life force through expansion, truth, freedom\nMoon in Pisces (17\u00b052') \u2014 emotions and instincts through intuition, dissolution, boundless compassion\nVenus in Scorpio (9\u00b013') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b059') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b057') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
