@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-19",
-  "updated_ist": "2026-12-19T15:45:07+05:30",
+  "date": "2026-12-20",
+  "updated_ist": "2026-12-20T15:50:29+05:30",
   "planets": {
     "sun": {
       "sign": "Sagittarius",
-      "degree": "27\u00b031'",
-      "longitude": 267.52,
+      "degree": "28\u00b032'",
+      "longitude": 268.54,
       "energy": "expansion, truth, freedom"
     },
     "moon": {
-      "sign": "Aries",
-      "degree": "24\u00b006'",
-      "longitude": 24.11,
-      "energy": "initiative, courage, new beginnings"
+      "sign": "Taurus",
+      "degree": "8\u00b006'",
+      "longitude": 38.11,
+      "energy": "stability, sensuality, endurance"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "11\u00b037'",
-      "longitude": 221.62,
+      "degree": "12\u00b030'",
+      "longitude": 222.51,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b057'",
-      "longitude": 146.95,
+      "degree": "26\u00b055'",
+      "longitude": 146.93,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "7\u00b059'",
-      "longitude": 7.99,
+      "degree": "8\u00b000'",
+      "longitude": 8.01,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Sagittarius (27\u00b031') \u2014 identity and life force through expansion, truth, freedom\nMoon in Aries (24\u00b006') \u2014 emotions and instincts through initiative, courage, new beginnings\nVenus in Scorpio (11\u00b037') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b057') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (7\u00b059') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Sagittarius (28\u00b032') \u2014 identity and life force through expansion, truth, freedom\nMoon in Taurus (8\u00b006') \u2014 emotions and instincts through stability, sensuality, endurance\nVenus in Scorpio (12\u00b030') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b055') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b000') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
