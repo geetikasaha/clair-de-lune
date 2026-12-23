@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-22",
-  "updated_ist": "2026-12-22T17:29:17+05:30",
+  "date": "2026-12-23",
+  "updated_ist": "2026-12-23T17:15:07+05:30",
   "planets": {
     "sun": {
       "sign": "Capricorn",
-      "degree": "0\u00b038'",
-      "longitude": 270.65,
+      "degree": "1\u00b039'",
+      "longitude": 271.65,
       "energy": "ambition, discipline, long-term structure"
     },
     "moon": {
       "sign": "Gemini",
-      "degree": "8\u00b026'",
-      "longitude": 68.44,
+      "degree": "23\u00b028'",
+      "longitude": 83.48,
       "energy": "communication, duality, curiosity"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "14\u00b022'",
-      "longitude": 224.37,
+      "degree": "15\u00b017'",
+      "longitude": 225.28,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b052'",
-      "longitude": 146.87,
+      "degree": "26\u00b050'",
+      "longitude": 146.84,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b002'",
-      "longitude": 8.05,
+      "degree": "8\u00b004'",
+      "longitude": 8.07,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Capricorn (0\u00b038') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Gemini (8\u00b026') \u2014 emotions and instincts through communication, duality, curiosity\nVenus in Scorpio (14\u00b022') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b052') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b002') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Capricorn (1\u00b039') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Gemini (23\u00b028') \u2014 emotions and instincts through communication, duality, curiosity\nVenus in Scorpio (15\u00b017') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b050') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b004') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
