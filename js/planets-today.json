@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-23",
-  "updated_ist": "2026-12-23T17:15:07+05:30",
+  "date": "2026-12-24",
+  "updated_ist": "2026-12-24T17:21:39+05:30",
   "planets": {
     "sun": {
       "sign": "Capricorn",
-      "degree": "1\u00b039'",
-      "longitude": 271.65,
+      "degree": "2\u00b040'",
+      "longitude": 272.68,
       "energy": "ambition, discipline, long-term structure"
     },
     "moon": {
-      "sign": "Gemini",
-      "degree": "23\u00b028'",
-      "longitude": 83.48,
-      "energy": "communication, duality, curiosity"
+      "sign": "Cancer",
+      "degree": "8\u00b051'",
+      "longitude": 98.86,
+      "energy": "emotion, nurturing, home and roots"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "15\u00b017'",
-      "longitude": 225.28,
+      "degree": "16\u00b013'",
+      "longitude": 226.22,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b050'",
-      "longitude": 146.84,
+      "degree": "26\u00b048'",
+      "longitude": 146.8,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b004'",
-      "longitude": 8.07,
+      "degree": "8\u00b005'",
+      "longitude": 8.09,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Capricorn (1\u00b039') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Gemini (23\u00b028') \u2014 emotions and instincts through communication, duality, curiosity\nVenus in Scorpio (15\u00b017') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b050') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b004') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Capricorn (2\u00b040') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Cancer (8\u00b051') \u2014 emotions and instincts through emotion, nurturing, home and roots\nVenus in Scorpio (16\u00b013') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b048') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b005') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
