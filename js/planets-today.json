@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-24",
-  "updated_ist": "2026-12-24T17:21:39+05:30",
+  "date": "2026-12-25",
+  "updated_ist": "2026-12-25T17:14:04+05:30",
   "planets": {
     "sun": {
       "sign": "Capricorn",
-      "degree": "2\u00b040'",
-      "longitude": 272.68,
+      "degree": "3\u00b041'",
+      "longitude": 273.69,
       "energy": "ambition, discipline, long-term structure"
     },
     "moon": {
       "sign": "Cancer",
-      "degree": "8\u00b051'",
-      "longitude": 98.86,
+      "degree": "24\u00b002'",
+      "longitude": 114.03,
       "energy": "emotion, nurturing, home and roots"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "16\u00b013'",
-      "longitude": 226.22,
+      "degree": "17\u00b009'",
+      "longitude": 227.15,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b048'",
-      "longitude": 146.8,
+      "degree": "26\u00b045'",
+      "longitude": 146.77,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b005'",
-      "longitude": 8.09,
+      "degree": "8\u00b007'",
+      "longitude": 8.12,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Capricorn (2\u00b040') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Cancer (8\u00b051') \u2014 emotions and instincts through emotion, nurturing, home and roots\nVenus in Scorpio (16\u00b013') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b048') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b005') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Capricorn (3\u00b041') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Cancer (24\u00b002') \u2014 emotions and instincts through emotion, nurturing, home and roots\nVenus in Scorpio (17\u00b009') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b045') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b007') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
