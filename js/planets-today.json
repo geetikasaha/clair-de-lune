@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-28",
-  "updated_ist": "2026-12-28T19:06:02+05:30",
+  "date": "2026-12-29",
+  "updated_ist": "2026-12-29T18:27:49+05:30",
   "planets": {
     "sun": {
       "sign": "Capricorn",
-      "degree": "6\u00b049'",
-      "longitude": 276.82,
+      "degree": "7\u00b048'",
+      "longitude": 277.82,
       "energy": "ambition, discipline, long-term structure"
     },
     "moon": {
       "sign": "Virgo",
-      "degree": "9\u00b003'",
-      "longitude": 159.05,
+      "degree": "22\u00b027'",
+      "longitude": 172.45,
       "energy": "analysis, devotion, refinement"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "20\u00b006'",
-      "longitude": 230.1,
+      "degree": "21\u00b003'",
+      "longitude": 231.05,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b037'",
-      "longitude": 146.63,
+      "degree": "26\u00b034'",
+      "longitude": 146.58,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b012'",
-      "longitude": 8.21,
+      "degree": "8\u00b014'",
+      "longitude": 8.24,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Capricorn (6\u00b049') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Virgo (9\u00b003') \u2014 emotions and instincts through analysis, devotion, refinement\nVenus in Scorpio (20\u00b006') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b037') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b012') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Capricorn (7\u00b048') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Virgo (22\u00b027') \u2014 emotions and instincts through analysis, devotion, refinement\nVenus in Scorpio (21\u00b003') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b034') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b014') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
