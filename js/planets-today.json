@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-29",
-  "updated_ist": "2026-12-29T18:27:49+05:30",
+  "date": "2026-12-30",
+  "updated_ist": "2026-12-30T17:39:57+05:30",
   "planets": {
     "sun": {
       "sign": "Capricorn",
-      "degree": "7\u00b048'",
-      "longitude": 277.82,
+      "degree": "8\u00b048'",
+      "longitude": 278.8,
       "energy": "ambition, discipline, long-term structure"
     },
     "moon": {
-      "sign": "Virgo",
-      "degree": "22\u00b027'",
-      "longitude": 172.45,
-      "energy": "analysis, devotion, refinement"
+      "sign": "Libra",
+      "degree": "5\u00b021'",
+      "longitude": 185.36,
+      "energy": "balance, partnership, harmony"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "21\u00b003'",
-      "longitude": 231.05,
+      "degree": "22\u00b000'",
+      "longitude": 232.01,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b034'",
-      "longitude": 146.58,
+      "degree": "26\u00b031'",
+      "longitude": 146.52,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b014'",
-      "longitude": 8.24,
+      "degree": "8\u00b016'",
+      "longitude": 8.27,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Capricorn (7\u00b048') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Virgo (22\u00b027') \u2014 emotions and instincts through analysis, devotion, refinement\nVenus in Scorpio (21\u00b003') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b034') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b014') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Capricorn (8\u00b048') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Libra (5\u00b021') \u2014 emotions and instincts through balance, partnership, harmony\nVenus in Scorpio (22\u00b000') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b031') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b016') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
