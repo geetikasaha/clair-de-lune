@@ -1,37 +1,37 @@
 {
-  "date": "2027-01-01",
-  "updated_ist": "2027-01-01T18:35:38+05:30",
+  "date": "2027-01-02",
+  "updated_ist": "2027-01-02T17:12:03+05:30",
   "planets": {
     "sun": {
       "sign": "Capricorn",
-      "degree": "10\u00b052'",
-      "longitude": 280.88,
+      "degree": "11\u00b050'",
+      "longitude": 281.84,
       "energy": "ambition, discipline, long-term structure"
     },
     "moon": {
       "sign": "Scorpio",
-      "degree": "1\u00b028'",
-      "longitude": 211.47,
+      "degree": "13\u00b008'",
+      "longitude": 223.15,
       "energy": "transformation, depth, intensity"
     },
     "venus": {
       "sign": "Scorpio",
-      "degree": "24\u00b002'",
-      "longitude": 234.04,
+      "degree": "24\u00b059'",
+      "longitude": 234.99,
       "energy": "transformation, depth, intensity"
     },
     "jupiter": {
       "sign": "Leo",
-      "degree": "26\u00b024'",
-      "longitude": 146.4,
+      "degree": "26\u00b020'",
+      "longitude": 146.34,
       "energy": "creativity, confidence, self-expression"
     },
     "saturn": {
       "sign": "Aries",
-      "degree": "8\u00b021'",
-      "longitude": 8.35,
+      "degree": "8\u00b023'",
+      "longitude": 8.39,
       "energy": "initiative, courage, new beginnings"
     }
   },
-  "prompt_block": "Sun in Capricorn (10\u00b052') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Scorpio (1\u00b028') \u2014 emotions and instincts through transformation, depth, intensity\nVenus in Scorpio (24\u00b002') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b024') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b021') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
+  "prompt_block": "Sun in Capricorn (11\u00b050') \u2014 identity and life force through ambition, discipline, long-term structure\nMoon in Scorpio (13\u00b008') \u2014 emotions and instincts through transformation, depth, intensity\nVenus in Scorpio (24\u00b059') \u2014 love, beauty and values through transformation, depth, intensity\nJupiter in Leo (26\u00b020') \u2014 expansion, wisdom and abundance through creativity, confidence, self-expression\nSaturn in Aries (8\u00b023') \u2014 discipline, karma and long cycles through initiative, courage, new beginnings"
 }
